@@ -81,12 +81,14 @@ $ svn co https://github.com/mrlongshen/ruTorrent-Themes/trunk/club-QuickBox
 ```
 
 **DarkBetter** [(screenshot)](https://i.imgur.com/PXXlJxq.png)
-![Screenshot](https://i.imgur.com/PXXlJxq.png "Screenshot of the themed interface")
+![Screenshot](https://i.imgur.com/PXXlJxq.png")
 ```
 $ cd /var/www/rutorrent/plugins/theme/themes
 $ svn co https://github.com/mrlongshen/ruTorrent-Themes/trunk/DarkBetter
 ```
 
+***
 
-## Contributing
+
+## _**Contributing**_
 This script are maintained by me (Grim Reaper).
